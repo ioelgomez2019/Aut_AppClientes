@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.ben-manes.caffeine",
+    "module": "caffeine",
+    "version": "3.2.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0-rc-3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.google.errorprone",
+          "module": "error_prone_annotations",
+          "version": {
+            "requires": "2.43.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "caffeine-3.2.3.jar",
+          "url": "caffeine-3.2.3.jar",
+          "size": 1020615,
+          "sha512": "7aa65de1cb087aa645d7217bd3162b3842fe40914b590238afc681b1d8b33647efb1fd948d21ed0210a40d4bbda882ed24f3e6d326f9a03131660ae9778bbb7b",
+          "sha256": "ca70c90a5d1ce1511880ce9c93d4ad22108f61111d3daf91eb52762b571bd179",
+          "sha1": "c097f0f6d21a0e6db88ea55836e26419b30dfe19",
+          "md5": "0258f45d43968523cc11beeb01b240f2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.google.errorprone",
+          "module": "error_prone_annotations",
+          "version": {
+            "requires": "2.43.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "caffeine-3.2.3.jar",
+          "url": "caffeine-3.2.3.jar",
+          "size": 1020615,
+          "sha512": "7aa65de1cb087aa645d7217bd3162b3842fe40914b590238afc681b1d8b33647efb1fd948d21ed0210a40d4bbda882ed24f3e6d326f9a03131660ae9778bbb7b",
+          "sha256": "ca70c90a5d1ce1511880ce9c93d4ad22108f61111d3daf91eb52762b571bd179",
+          "sha1": "c097f0f6d21a0e6db88ea55836e26419b30dfe19",
+          "md5": "0258f45d43968523cc11beeb01b240f2"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "caffeine-3.2.3-javadoc.jar",
+          "url": "caffeine-3.2.3-javadoc.jar",
+          "size": 4340057,
+          "sha512": "17508cb076b969dd5e3edb0dd48e5be8dffa0a93259155a4ee5476adc49d0ba1e87f7e97f4ecbdac5c4c74d3393e4a955bdef8b2a95f439ca4a4f88ebedb9260",
+          "sha256": "42f2536f0121d86532cf66f149e943f98cd3f5158599265ccb6f92dcbb5a8ad6",
+          "sha1": "f531cc086bf3d783ec40598fa5a00797ab0173e9",
+          "md5": "462cc152a1f5406a420fe92f647bb8d5"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "caffeine-3.2.3-sources.jar",
+          "url": "caffeine-3.2.3-sources.jar",
+          "size": 809956,
+          "sha512": "32a0b1480400d81d08c11ee22e9c616696db000151d424894dc473c10aa1bb3397b11080c588253579468ae98bc976a4be6145be5d4343bd69aea735b0faf00b",
+          "sha256": "60434a548af57d0dbe13b1aa4aaf08816e5bf1d3442264c669246f8929f4b757",
+          "sha1": "ee95458752b435bfde2224ecb5880ff81a3a114b",
+          "md5": "43ef101136979733850bc0c2a692ff99"
+        }
+      ]
+    }
+  ]
+}
