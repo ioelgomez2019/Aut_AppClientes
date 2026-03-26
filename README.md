@@ -18,7 +18,7 @@ ngtest/
 |   |   |-- pagos/pago_servicio.json
 |   |   `-- perfil/actualizacion_perfil.json
 |   `-- features/
-|       |-- login/inicio_login_appclientes.feature
+|       |-- login/inicioLoginAppClientes.feature
 |       |-- cuentas/consulta_saldo.feature
 |       |-- transferencias/transferencia_terceros.feature
 |       |-- pagos/pago_servicio.feature

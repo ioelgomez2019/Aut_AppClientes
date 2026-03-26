@@ -38,7 +38,11 @@ public class CucumberHooks {
             return;
         }
 
-        byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
-        scenario.attach(screenshot, "image/png", "failure-screenshot");
+        try {
+            byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
+            scenario.attach(screenshot, "image/png", "failure-screenshot");
+        } catch (Exception exception) {
+            scenario.log("No se pudo tomar screenshot al fallar: " + exception.getMessage());
+        }
     }
 }

@@ -25,7 +25,7 @@ ngtest/
 |   |       `-- actualizacion_perfil.json
 |   `-- features/
 |       |-- login/
-|       |   `-- inicio_login_appclientes.feature
+|       |   `-- inicioLoginAppClientes.feature
 |       |-- cuentas/
 |       |   `-- consulta_saldo.feature
 |       |-- transferencias/

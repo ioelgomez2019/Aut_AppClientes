@@ -28,11 +28,39 @@ public class LoginSteps {
         loginActions.waitForInitialAlertWindow();
     }
 
+    @When("gestiona los permisos iniciales de ubicacion y notificaciones")
+    public void gestionaLosPermisosInicialesDeUbicacionYNotificaciones() {
+        loginActions.resolveInitialPermissions();
+    }
+
+    @When("hace click en boron iniciar session")
+    public void haceClickEnBoronIniciarSession() {
+        loginActions.clickStartSessionButton();
+    }
+
+    @When("ingresa datos {string} y pasword {string}")
+    public void ingresaDatosYPasword(String dni, String password) {
+        loginActions.enterCredentials(dni, password);
+    }
+
+    @Then("hace click en inciciar session")
+    public void haceClickEnInciciarSession() {
+        loginActions.clickFinalLoginButton();
+    }
+
     @Then("cierra la alerta inicial con boton X")
     public void cierraLaAlertaInicialConBotonX() {
         Assertions.assertTrue(
                 loginActions.closeInitialAlertWithXIfPresent(),
                 "No se encontro una alerta inicial con boton X para cerrar"
+        );
+    }
+
+    @Then("finaliza el ingreso inicial de la app")
+    public void finalizaElIngresoInicialDeLaApp() {
+        Assertions.assertTrue(
+                loginActions.wasInitialFlowCompleted(),
+                "No se pudo completar el flujo inicial de permisos y continuar"
         );
     }
 

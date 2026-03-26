@@ -20,6 +20,12 @@ public final class AppiumConfig {
                 .setAppActivity(EnvironmentConfig.get("app.activity"))
                 .setNoReset(Boolean.parseBoolean(EnvironmentConfig.getOrDefault("app.no.reset", "true")));
 
+        options.setCapability("adbExecTimeout", 120000);
+        options.setCapability("uiautomator2ServerLaunchTimeout", 120000);
+        options.setCapability("uiautomator2ServerInstallTimeout", 120000);
+        options.setCapability("androidInstallTimeout", 120000);
+        options.setCapability("newCommandTimeout", 180);
+
         String platformVersion = EnvironmentConfig.getOptional("platform.version");
         if (!platformVersion.isBlank()) {
             options.setPlatformVersion(platformVersion);
